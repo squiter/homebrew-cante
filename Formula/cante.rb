@@ -1,9 +1,9 @@
 class Cante < Formula
   desc "Spotify lyrics overlay for macOS"
   homepage "https://github.com/squiter/cante"
-  url "https://github.com/squiter/cante/releases/download/v0.3.1/cante-v0.3.1-macos-arm64.tar.gz"
-  version "0.3.1"
-  sha256 "08c34bdbbacdf7ab0eec9b1fced49a81449dd992a281a350759493e6e610f710"
+  url "https://github.com/squiter/cante/releases/download/v0.3.2/cante-v0.3.2-macos-arm64.tar.gz"
+  version "0.3.2"
+  sha256 "7f25a93a76a40dc9dd004adf80dfd74f1f5ab8274436b8277915e4d70f618015"
   license "MIT"
 
   depends_on arch: :arm64
